@@ -29,6 +29,3 @@ Built with **Tailwind CSS**, the app provides a clean, responsive, and minimal U
 | 📚 **Open Library API** | Free book metadata source |
 
 ---
-
-## 🧩 Folder Structure
-
